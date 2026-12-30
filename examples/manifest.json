@@ -1,0 +1,16 @@
+{
+  "size": [200, 120], "dpi": 150, "out": "sample.psd", "preview": "sample.png", "guides": { "x": [10, 190], "y": [10] },
+  "layers": [
+    { "type": "group", "name": "背景", "children": [ { "type": "rect", "name": "底色", "x": 0, "y": 0, "w": 200, "h": 120, "fill": "#EEF1F2" } ] },
+    { "type": "group", "name": "图", "children": [
+      { "type": "image", "name": "照片", "file": "sample_photo.png", "x": 10, "y": 30, "w": 60, "h": 70, "fit": "cover", "focus": [0.5, 0.2], "radius": 4 },
+      { "type": "image", "name": "矢量图", "file": "sample_drawing.svg", "x": 80, "y": 30, "w": 110, "h": 55 },
+      { "type": "rect", "name": "渐变", "x": 80, "y": 90, "w": 110, "h": 10, "gradient": { "angle": 0, "stops": [[0, "#2F6F73", 1], [1, "#2F6F73", 0]] }, "blend": "multiply" },
+      { "type": "ellipse", "name": "圆", "x": 180, "y": 10, "w": 10, "h": 10, "stroke": "#2F6F73", "strokeWidth": 0.6, "dash": [3, 2] }
+    ] },
+    { "type": "group", "name": "文字", "children": [
+      { "type": "text", "name": "标题", "text": "搭建测试，English 123", "x": 10, "y": 20, "size": 8, "font": "MicrosoftYaHei-Bold", "color": "#1C2B2D", "runs": [[5, {}], [99, { "color": "#2F6F73" }]] },
+      { "type": "text", "name": "居中两行", "text": "第一行，\n第二行。", "x": 100, "y": 108, "size": 4, "leading": 6, "align": "center", "font": "MicrosoftYaHei", "color": "#1C2B2D" }
+    ] }
+  ]
+}
